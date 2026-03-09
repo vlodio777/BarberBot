@@ -1,0 +1,7 @@
+aiogram>=3.0
+sqlalchemy[asyncio]
+aiosqlite
+python-dotenv
+hypothesis
+pytest
+pytest-asyncio
